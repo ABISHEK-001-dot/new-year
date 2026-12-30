@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101020">
+  <meta name="description" content="Leave a little year-end wish. Your name is always optional.">
+  <title>Year-end Notes · BLAZE</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101020;--text:#f7f3ff;--muted:#b4b0c9;--accent:#c4adff;--line:rgba(210,195,255,.17)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 13% 28%,#30204d 0%,transparent 43%),radial-gradient(ellipse at 94% 83%,#202447 0%,transparent 40%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    button,input,textarea{font:inherit}
+    .shell{max-width:1180px;margin:auto;padding:28px 48px 22px}
+    header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:22px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:17px;font-weight:720;letter-spacing:-.03em}
+    .mark{display:grid;place-items:center;width:37px;height:37px;border:1px solid #775ca7;border-radius:12px;background:#352650;color:#e0ccff}
+    .edition{font-size:11px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:8px 13px}
+    main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:66px;padding:65px 0 48px}
+    .eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:750;color:var(--accent);display:flex;align-items:center;gap:9px}
+    .dot{width:7px;height:7px;background:#c4adff;border-radius:50%;box-shadow:0 0 12px #ad8bff}
+    h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(44px,5.7vw,78px);letter-spacing:-.065em;line-height:1.04;margin:19px 0}
+    h1 em{font-weight:400;color:#cdb7ff}
+    .intro{font-size:17px;color:var(--muted);line-height:1.65;max-width:440px;margin:0}
+    .art{width:100%;max-width:470px;display:block;margin:12px auto 0;overflow:visible}
+    .privacy{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:13px;margin-top:8px}
+    .privacy svg{color:var(--accent);flex-shrink:0}
+    .card{background:linear-gradient(145deg,rgba(49,39,72,.94),rgba(27,26,48,.96));border:1px solid var(--line);border-radius:25px;padding:32px;box-shadow:0 22px 65px #08071655}
+    .card h2{font-size:27px;letter-spacing:-.045em;line-height:1.2;margin:0 0 7px}
+    .sub{font-size:14px;color:var(--muted);line-height:1.55;margin:0 0 25px}
+    label,.field-label{font-size:14px;font-weight:650}
+    .optional{font-size:12px;font-weight:450;color:var(--muted);margin-left:5px}
+    .field{margin-bottom:20px}
+    input[type=text],textarea{display:block;width:100%;background:#171629;border:1px solid #514863;color:var(--text);border-radius:12px;padding:13px 15px;margin-top:9px;outline:none}
+    input[type=text]{height:48px}
+    textarea{min-height:155px;resize:vertical;line-height:1.5}
+    input::placeholder,textarea::placeholder{color:#938ca8}
+    input:focus,textarea:focus,button:focus-visible{outline:2px solid #c4adff;outline-offset:3px}
+    .counter{display:flex;justify-content:flex-end;color:var(--muted);font-size:12px;margin-top:5px}
+    .anon{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--muted);cursor:pointer;margin:0 0 22px}
+    input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:#bfa6ff}
+    button{width:100%;border:0;border-radius:12px;padding:14px 17px;background:linear-gradient(110deg,#cbb6ff,#a899ff);color:#20143d;font-weight:750;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;min-height:49px;transition:filter .18s,transform .18s}
+    button:hover:not(:disabled){filter:brightness(1.09);transform:translateY(-1px)}
+    button:disabled{opacity:.7;cursor:wait}
+    .status{font-size:14px;line-height:1.5;margin:12px 0 0;overflow-wrap:anywhere}
+    .status:empty{display:none}
+    .status.error{color:#ffb9c5}
+    .status.success{color:#a7f3cd}
+    .footnote{text-align:center;color:var(--muted);font-size:12px;margin:13px 0 0}
+    .trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+    footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px;text-align:center}
+    [hidden]{display:none!important}
+    @media(max-width:800px){.shell{padding:20px 22px}main{gap:25px;padding:38px 0 30px}.card{padding:23px}}
+    @media(max-width:660px){main{grid-template-columns:1fr;gap:23px;padding-top:29px}.shell{padding:16px 19px 20px}header{padding-bottom:15px}.edition{font-size:10px;padding:7px 10px}h1{font-size:clamp(43px,11vw,66px);margin:12px 0}.intro{font-size:15px}.art{max-width:285px;margin:5px auto 0}.privacy{margin-top:0}.card{padding:22px;border-radius:20px}.card h2{font-size:24px}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand">
+        <span class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="m4 8 8 6 8-6"/></svg></span>
+        Year-end Notes
+      </div>
+      <span class="edition" id="edition">Year-end edition</span>
+    </header>
+    <main>
+      <section aria-labelledby="hero-title">
+        <div class="eyebrow"><span class="dot"></span> A note for BLAZE</div>
+        <h1 id="hero-title">Before the<br>year <em>ends.</em></h1>
+        <p class="intro">Leave a wish, a memory, or a few words for the new year. Every note means something to me.</p>
+        <svg class="art" viewBox="0 0 460 260" role="img" aria-label="An illustrated envelope with a glowing star and a handwritten note">
+          <defs>
+            <radialGradient id="glow"><stop stop-color="#ad7cff" stop-opacity=".32"/><stop offset="1" stop-color="#ad7cff" stop-opacity="0"/></radialGradient>
+            <linearGradient id="env" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9274df"/><stop offset="1" stop-color="#523c8d"/></linearGradient>
+            <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e9ff"/><stop offset="1" stop-color="#bfa6f4"/></linearGradient>
+            <filter id="shadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="9"/></filter>
+          </defs>
+          <ellipse cx="228" cy="135" rx="215" ry="125" fill="url(#glow)"/>
+          <g fill="none" stroke="#ac90f4" opacity=".23"><ellipse cx="225" cy="143" rx="185" ry="65" transform="rotate(-12 225 143)"/><ellipse cx="225" cy="143" rx="211" ry="83" transform="rotate(-12 225 143)"/></g>
+          <g fill="#d9c3ff"><path d="M53 68l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M395 37l2.5 8 8 2.5-8 2.5-2.5 8-2.5-8-8-2.5 8-2.5z"/><circle cx="90" cy="39" r="2"/><circle cx="374" cy="113" r="2"/><circle cx="48" cy="165" r="2"/><circle cx="332" cy="29" r="2"/><circle cx="408" cy="180" r="2"/></g>
+          <ellipse cx="230" cy="224" rx="120" ry="14" fill="#090616" opacity=".5" filter="url(#shadow)"/>
+          <g transform="rotate(-8 230 145)">
+            <path d="M111 111L230 43l119 68v94H111z" fill="#63499e" stroke="#b89af7" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="137" y="54" width="186" height="139" rx="9" fill="url(#paper)"/>
+            <g stroke="#8666b7" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M160 84h97M160 96h132M160 108h112"/></g>
+            <path d="M111 111l119 66 119-66v91q0 10-10 10H121q-10 0-10-10z" fill="url(#env)" stroke="#b49aec" stroke-width="1.5"/>
+            <path d="M113 207l88-60m146 60-88-60" fill="none" stroke="#c5aaff" stroke-opacity=".65" stroke-width="1.5"/>
+            <circle cx="230" cy="163" r="15" fill="#d3b8ff" stroke="#8464bf" stroke-width="2"/>
+            <path d="M230 154l2.5 5.5 6 .7-4.4 4.3 1.1 6-5.2-3-5.2 3 1-6-4.3-4.3 6-.7z" fill="#6a49a4"/>
+          </g>
+        </svg>
+        <div class="privacy"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Your note is sent privately to me.</div>
+      </section>
+      <section class="card" aria-labelledby="form-title">
+        <h2 id="form-title">Write your note</h2>
+        <p class="sub">Share whatever you’d like. You can leave your name blank or stay anonymous.</p>
+        <form id="wish-form">
+          <div class="field" id="name-field">
+            <label for="sender">Your name <span class="optional">Optional</span></label>
+            <input id="sender" name="name" type="text" maxlength="80" autocomplete="name" placeholder="How should I call you?">
+          </div>
+          <label class="anon"><input id="anonymous" type="checkbox"> Send as anonymous</label>
+          <div class="field">
+            <label for="message">Your wish</label>
+            <textarea id="message" name="message" maxlength="1000" required placeholder="Write your year-end message here…"></textarea>
+            <div class="counter" id="counter" aria-live="off">0 / 1000</div>
+          </div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit" id="send">Send my note <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="m22 2-11 11"/></svg></button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+          <p class="footnote">Thank you for leaving a little piece of your year.</p>
+        </form>
+      </section>
+    </main>
+    <footer>Made for year-end memories <span aria-hidden="true">✦</span></footer>
+  </div>
+  <script>
+    // Paste your Formspree form endpoint between the quotes before publishing.
+    const FORM_ENDPOINT = "https://formspree.io/f/xoewrgly";
+    const form = document.getElementById("wish-form");
+    const sender = document.getElementById("sender");
+    const nameField = document.getElementById("name-field");
+    const anonymous = document.getElementById("anonymous");
+    const message = document.getElementById("message");
+    const counter = document.getElementById("counter");
+    const send = document.getElementById("send");
+    const status = document.getElementById("status");
+    const year = new Date().getFullYear();
+    document.getElementById("edition").textContent = year + " edition";
+    function updateCounter(){ counter.textContent = message.value.length + " / 1000"; }
+    function updateAnonymous(){
+      nameField.hidden = anonymous.checked;
+      sender.disabled = anonymous.checked;
+      if(anonymous.checked) sender.value = "";
+    }
+    function showStatus(text, kind){
+      status.textContent = text;
+      status.className = "status " + kind;
+    }
+    anonymous.addEventListener("change", updateAnonymous);
+    message.addEventListener("input", updateCounter);
+    updateCounter();
+    updateAnonymous();
+    let sending = false;
+    form.addEventListener("submit", async function(event){
+      event.preventDefault();
+      if(sending) return;
+      const note = message.value.trim();
+      if(!note){ showStatus("Please write a wish first.", "error"); message.focus(); return; }
+      if(note.length > 1000){ showStatus("Please keep your wish within 1000 characters.", "error"); return; }
+      if(!/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+\/?$/.test(FORM_ENDPOINT)){
+        showStatus("Sending is not set up yet. Please try again after the owner configures this site.", "error");
+        return;
+      }
+      const data = new FormData(form);
+      data.set("name", anonymous.checked || !sender.value.trim() ? "Anonymous" : sender.value.trim());
+      data.set("message", note);
+      sending = true;
+      send.disabled = true;
+      send.textContent = "Sending…";
+      showStatus("", "");
+      const controller = new AbortController();
+      const timer = setTimeout(function(){ controller.abort(); }, 20000);
+      // Freeze the fields until the request completes so edits cannot be lost on reset.
+      const fields = [sender, anonymous, message];
+      fields.forEach(function(field){ field.disabled = true; });
+      try{
+        const response = await fetch(FORM_ENDPOINT, {
+          method:"POST", body:data, headers:{Accept:"application/json"}, signal:controller.signal
+        });
+        if(!response.ok){
+          let detail = "";
+          try{
+            const result = await response.json();
+            if(Array.isArray(result.errors)) detail = result.errors.map(function(e){ return e.message || ""; }).filter(Boolean).join(" ");
+          }catch(e){}
+          showStatus(detail || "Your note could not be sent. Please try again later.", "error");
+        }else{
+          form.reset();
+          updateCounter();
+          showStatus("Your note was sent. Thank you for your wish!", "success");
+        }
+      }catch(e){
+        showStatus("We couldn’t confirm delivery. Check your connection before trying again, as your note may have been received.", "error");
+      }finally{
+        clearTimeout(timer);
+        sending = false;
+        send.disabled = false;
+        send.innerHTML = 'Send my note <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="m22 2-11 11"/></svg>';
+        fields.forEach(function(field){ field.disabled = false; });
+        updateAnonymous();
+      }
+    });
+  </script>
+</body>
+</html>
